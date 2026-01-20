@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "cobblecraft",
+  "version": "${version}",
+  "name": "CobbleCraft",
+  "description": "CobbleCraft",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/cobblecraft/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "server": [
+      "com.github.duskong.cobblecraft.CobblecraftServer"
+    ]
+  },
+  "mixins": [
+    "cobblecraft.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
